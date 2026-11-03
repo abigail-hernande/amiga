@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+   
+    <div class="corazones">💗 💕 💖 💗 💞</div>
+
+    <main class="contenedor">
+
+        <h1>💕 Test de mejor amiga 💕</h1>
+
+        <p class="subtitulo">
+            ¡Demuestra cuánto conoces nuestra amistad!
+        </p>
+
+        <form id="formAmiga">
+
+            <label for="nombre">¿Cómo te llamas?</label>
+            <input type="text" id="nombre"
+                placeholder="Escribe tu nombre..." required>
+
+            <label for="apodo">¿Cuál es mi apodo?</label>
+            <input type="text" id="apodo"
+                placeholder="Mi apodo es..." required>
+
+            <label for="tiempo">¿Cuánto tiempo llevamos de amistad?</label>
+            <select id="tiempo" required>
+                <option value="">Selecciona una respuesta</option>
+                <option>Menos de un año</option>
+                <option>1 a 3 años</option>
+                <option>Más de 3 años</option>
+                <option>Toda la vida</option>
+            </select>
+
+            <label for="recuerdo">
+                ¿Cuál es tu recuerdo favorito conmigo?
+            </label>
+            <input type="text" id="recuerdo"
+                placeholder="Nuestro mejor recuerdo..." required>
+
+            <label for="amor">¿Me quieres?</label>
+            <select id="amor" required>
+                <option value="">Elige una respuesta</option>
+                <option value="si">¡SÍ, MUCHÍSIMO! 💗</option>
+                <option value="no">No 😒</option>
+            </select>
+
+            <button type="submit">Enviar respuestas 💘</button>
+
+        </form>
+
+        <div id="resultado" class="resultado"></div>
+
+        <button id="premio" class="premio oculto">
+            RECLAMAR PREMIO 🎁
+        </button>
+
+    </main>
+
+    <script src="script.js"></script> 
+</body>
+</html>
