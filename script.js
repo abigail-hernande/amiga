@@ -1,3 +1,4 @@
+
 const formulario = document.getElementById("formAmiga");
 const resultado = document.getElementById("resultado");
 const premio = document.getElementById("premio");
@@ -7,48 +8,56 @@ formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
     const nombre = document.getElementById("nombre").value;
-    const amor = document.getElementById("amor").value;
+    const felicitacion = document.getElementById("felicitacion").value;
+    const deseo = document.getElementById("deseo").value;
+    const cualidad = document.getElementById("cualidad").value;
 
-    if (amor === "si") {
+    resultado.innerHTML = `
+        🎀 ¡MUCHAS GRACIAS, ${nombre.toUpperCase()}! 🎀
+        <br><br>
+        Tu felicitación para Melany Sofía ha sido recibida. 💗
+        <br><br>
+        <strong>Tu mensaje:</strong>
+        <br>
+        "${felicitacion}"
+        <br><br>
+        <strong>Tu deseo para Melany:</strong>
+        <br>
+        ${deseo}
+        <br><br>
+        <strong>Lo que sientes:</strong>
+        <br>
+        ${cualidad}
+        <br><br>
+        ¡Gracias por compartir tanto amor en este día tan especial! 🌸
+    `;
 
-        resultado.innerHTML = `
-            ¡FELICIDADES, ${nombre.toUpperCase()}! 💗🥹
-            <br><br>
-            Has aprobado el examen de mejor amiga.
-            <br>
-            ¡Sabía que me querías muchísimo! 💕
-            <br><br>
-            Tu premio te está esperando...
-        `;
-
-        premio.classList.remove("oculto");
-
-    } else {
-
-        resultado.innerHTML = `
-            ¿¿¿CÓMO QUE NO??? 😭💔
-            <br><br>
-            Respuesta incorrecta.
-            <br>
-            ¡Inténtalo otra vez! 😒
-        `;
-
-        premio.classList.add("oculto");
-    }
+    premio.classList.remove("oculto");
 
 });
 
 premio.addEventListener("click", function() {
 
+    const consejo = document.getElementById("consejo").value;
+
     resultado.innerHTML = `
-        🎀 ¡PREMIO DESBLOQUEADO! 🎀
+        🎀 ¡SORPRESA ESPECIAL! 🎀
         <br><br>
-        Tu premio es...
+        ¡BIENVENIDA AL MUNDO, MELANY SOFÍA! 👶🏻💗
+        <br><br>
+        Que tu vida esté llena de amor,
+        felicidad, salud y momentos maravillosos.
+        <br><br>
+        Que nunca te falten motivos para sonreír
+        y personas que te quieran muchísimo.
+        <br><br>
+        <strong>Un consejito para cuando crezcas:</strong>
         <br>
-        ¡SEGUIR SOPORTÁNDOME TODA LA VIDA! 💗😭
+        "${consejo}"
         <br><br>
-        Gracias por ser mi mejor amiga.
-        ¡TE QUIERO MUCHÍSIMO! 💕
+        🌸 ¡TE DESEAMOS UNA VIDA MARAVILLOSA! 🌸
+        <br><br>
+        Con muchísimo cariño. 💕
     `;
 
     premio.classList.add("oculto");

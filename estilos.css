@@ -1,98 +1,19 @@
-body{
-        margin: 0;
+
+* {
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    background: #fff5f7;
+    background: linear-gradient(135deg, #fff0f5, #ffe0eb, #fff7fa);
     font-family: 'Arial', sans-serif;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 30px 15px;
-}
-
-.contenedor {
-    background: #ffffff;
-    width: 100%;
-    max-width: 420px;
-    padding: 30px;
-    border-radius: 25px;
-    text-align: center;
-    box-shadow: 0 8px 25px #e9b6c8;
-    border: 2px solid #ffd4e1;
-}
-
-h1 {
-    color: #e66b91;
-    font-size: 27px;
-    margin-bottom: 12px;
-}
-
-.subtitulo {
-    color: #99717e;
-    margin-bottom: 25px;
-    font-size: 14px;
-}
-
-label {
-    display: block;
-    text-align: left;
-    font-weight: bold;
-    color: #bd587b;
-    margin-top: 20px;
-}
-
-input, select {
-    width: 100%;
-    padding: 12px;
-    margin-top: 9px;
-    border: 2px solid #f3b9cc;
-    border-radius: 12px;
-    outline: none;
-    font-size: 14px;
-    background: #fffafd;
-}
-
-input:focus, select:focus {
-    border-color: #e66b91;
-    box-shadow: 0 0 6px #f5c0d1;
-}
-
-button {
-    background: #ec668d;
-    color: white;
-    border: none;
-    padding: 13px 22px;
-    border-radius: 12px;
-    margin-top: 25px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: #d94372;
-    transform: scale(1.05);
-}
-
-.resultado {
-    margin-top: 25px;
-    color: #e34f80;
-    font-size: 19px;
-    font-weight: bold;
-    line-height: 1.5;
-}
-
-.premio {
-    background: #f5a3bd;
-}
-
-.oculto {
-    display: none;
+    padding: 70px 15px 35px;
+    overflow-x: hidden;
 }
 
 .corazones {
@@ -101,9 +22,124 @@ button:hover {
     left: 0;
     width: 100%;
     text-align: center;
-    font-size: 25px;
+    font-size: 27px;
+    letter-spacing: 8px;
     animation: flotar 2s infinite alternate;
     pointer-events: none;
+}
+
+.contenedor {
+    background: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    max-width: 470px;
+    padding: 35px 30px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(218, 120, 155, 0.22);
+    border: 3px solid #ffd1e0;
+    position: relative;
+}
+
+.contenedor::before {
+    content: "🧸";
+    display: block;
+    font-size: 48px;
+    margin-bottom: 12px;
+    animation: osito 3s infinite ease-in-out;
+}
+
+.contenedor::after {
+    content: "🌸 🎀 🌸";
+    display: block;
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+h1 {
+    color: #df6892;
+    font-size: 27px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.subtitulo {
+    color: #a47788;
+    margin-bottom: 25px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    color: #bd6484;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-top: 9px;
+    border: 2px solid #f4c3d3;
+    border-radius: 14px;
+    outline: none;
+    font-size: 14px;
+    background: #fff8fb;
+    color: #94677a;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #c9a2b1;
+}
+
+input:focus, select:focus {
+    border-color: #e66b91;
+    box-shadow: 0 0 9px #f7c5d6;
+    background: #ffffff;
+}
+
+button {
+    background: linear-gradient(135deg, #ed86a8, #e65d8c);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 15px;
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px rgba(225, 99, 143, 0.2);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #e66b91, #d94779);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(225, 99, 143, 0.3);
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 18px;
+    color: #d95683;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.8;
+    background: #fff0f5;
+    border: 2px dashed #f2a8c1;
+    border-radius: 18px;
+    overflow-wrap: anywhere;
+}
+
+.premio {
+    background: linear-gradient(135deg, #f5a3bd, #e66b91);
+}
+
+.oculto {
+    display: none;
 }
 
 @keyframes flotar {
@@ -113,5 +149,30 @@ button:hover {
 
     to {
         transform: translateY(12px);
+    }
+}
+
+@keyframes osito {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(5deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .corazones {
+        font-size: 21px;
+        letter-spacing: 4px;
     }
 }

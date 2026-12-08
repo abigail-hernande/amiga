@@ -1,67 +1,83 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="estilos.css">
+    <title>Bienvenida Melany Sofía 🎀</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-   
-    <div class="corazones">💗 💕 💖 💗 💞</div>
+
+    <div class="corazones">🎀 💗 🧸 🌸 💕</div>
 
     <main class="contenedor">
 
-        <h1>💕 Test de mejor amiga 💕</h1>
+        <h1>🌸 ¡Bienvenida, Melany Sofía! 🌸</h1>
 
         <p class="subtitulo">
-            ¡Demuestra cuánto conoces nuestra amistad!
+            ¡Hoy celebramos la llegada de una princesita!
+            Acompáñanos a darle todo nuestro amor 💗
         </p>
 
         <form id="formAmiga">
 
-            <label for="nombre">¿Cómo te llamas?</label>
+            <label for="nombre">
+                ¿Cuál es tu nombre?
+            </label>
             <input type="text" id="nombre"
                 placeholder="Escribe tu nombre..." required>
 
-            <label for="apodo">¿Cuál es mi apodo?</label>
-            <input type="text" id="apodo"
-                placeholder="Mi apodo es..." required>
-
-            <label for="tiempo">¿Cuánto tiempo llevamos de amistad?</label>
-            <select id="tiempo" required>
-                <option value="">Selecciona una respuesta</option>
-                <option>Menos de un año</option>
-                <option>1 a 3 años</option>
-                <option>Más de 3 años</option>
-                <option>Toda la vida</option>
-            </select>
-
-            <label for="recuerdo">
-                ¿Cuál es tu recuerdo favorito conmigo?
+            <label for="felicitacion">
+                ¿Qué mensaje le dedicarías a Melany Sofía?
             </label>
-            <input type="text" id="recuerdo"
-                placeholder="Nuestro mejor recuerdo..." required>
+            <input type="text" id="felicitacion"
+                placeholder="Escribe tus buenos deseos..." required>
 
-            <label for="amor">¿Me quieres?</label>
-            <select id="amor" required>
-                <option value="">Elige una respuesta</option>
-                <option value="si">¡SÍ, MUCHÍSIMO! 💗</option>
-                <option value="no">No 😒</option>
+            <label for="deseo">
+                ¿Qué deseas para la pequeña Melany?
+            </label>
+            <select id="deseo" required>
+                <option value="">Selecciona una respuesta</option>
+                <option>Muchísima salud y felicidad 💗</option>
+                <option>Una vida llena de amor 🌸</option>
+                <option>Muchos sueños por cumplir ✨</option>
+                <option>Que siempre esté rodeada de amor 🧸</option>
             </select>
 
-            <button type="submit">Enviar respuestas 💘</button>
+            <label for="cualidad">
+                ¿Qué palabra describe lo que sientes por su llegada?
+            </label>
+            <select id="cualidad" required>
+                <option value="">Elige una palabra</option>
+                <option>Felicidad 💕</option>
+                <option>Emoción 🥹</option>
+                <option>Amor infinito 💗</option>
+                <option>Ternura 🎀</option>
+            </select>
+
+            <label for="consejo">
+                ¿Qué consejo bonito le darías para cuando crezca?
+            </label>
+            <input type="text" id="consejo"
+                placeholder="Un consejito especial..." required>
+
+            <button type="submit">
+                Enviar felicitación 💌
+            </button>
 
         </form>
 
         <div id="resultado" class="resultado"></div>
 
         <button id="premio" class="premio oculto">
-            RECLAMAR PREMIO 🎁
+            VER SORPRESA 🎁
         </button>
 
     </main>
 
-    <script src="script.js"></script> 
+    <script src="script.js"></script>
+
 </body>
 </html>
